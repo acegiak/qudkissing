@@ -37,7 +37,7 @@ namespace XRL.World.Parts
 
         string factionName(){
             if(Factions.get(this.interestedFaction)!= null){
-                return Factions.get(this.interestedFaction).getFormattedName();
+                return Factions.get(this.interestedFaction).GetFormattedName();
             }
             return "?"+this.interestedFaction;
         }
